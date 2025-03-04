@@ -1,3 +1,5 @@
+import { BlogEntry } from './components/BlogEntry';
+import { ImprintColumn } from './components/ImprintColumn';
 import { Product } from './components/Product';
 
 export default function Home() {
@@ -653,84 +655,27 @@ export default function Home() {
         </div>
         <div className="relative mx-auto w-full max-w-7xl items-center px-5 py-12 md:px-12 lg:px-24">
           <div className="mx-auto grid w-full grid-cols-1 gap-6 lg:grid-cols-3">
-            <div className="flex flex-col rounded-xl bg-white p-6 shadow-lg">
-              <img
-                className="mb-8 w-full rounded-xl object-cover object-center"
-                src="/assets/images/fashion-trends.jpg"
-                alt="blog"
-              />
-              <h2 className="text-primary mb-2 text-xs font-semibold tracking-widest uppercase">
-                Fashion Trends
-              </h2>
-              <h1 className="text-gray-dark mb-4 text-2xl leading-none font-semibold tracking-tighter lg:text-3xl">
-                Latest Shirt Trends for 2024
-              </h1>
-              <p className="text-gray-txt flex-grow text-base leading-relaxed font-medium">
-                Explore the hottest shirt trends of 2024. From bold prints to
-                classNameic styles, stay ahead of the fashion curve with our
-                expert insights.
-              </p>
-              <div className="mt-8">
-                <a
-                  href="#"
-                  className="bg-primary hover:border-primary hover:text-primary w-full rounded-full border border-transparent px-4 py-2 font-semibold text-white hover:bg-transparent"
-                >
-                  Read more
-                </a>
-              </div>
-            </div>
-            <div className="flex flex-col rounded-xl bg-white p-6 shadow-lg">
-              <img
-                className="mb-8 w-full rounded-xl object-cover object-center"
-                src="/assets/images/stylisng-tips.jpg"
-                alt="blog"
-              />
-              <h2 className="text-primary mb-2 text-xs font-semibold tracking-widest uppercase">
-                Styling Tips
-              </h2>
-              <h1 className="text-gray-dark mb-4 text-2xl leading-none font-semibold tracking-tighter lg:text-3xl">
-                How to Style Your Shirt for Any Occasion
-              </h1>
-              <p className="text-gray-txt flex-grow text-base leading-relaxed font-medium">
-                Learn how to style your shirt for different occasions, whether
-                it's a casual day out or a formal event. Get tips from fashion
-                experts.
-              </p>
-              <div className="mt-8">
-                <a
-                  href="#"
-                  className="bg-primary hover:border-primary hover:text-primary w-full rounded-full border border-transparent px-4 py-2 font-semibold text-white hover:bg-transparent"
-                >
-                  Read more
-                </a>
-              </div>
-            </div>
-            <div className="flex flex-col rounded-xl bg-white p-6 shadow-lg">
-              <img
-                className="mb-8 w-full rounded-xl object-cover object-center"
-                src="/assets/images/customer-stories.jpg"
-                alt="blog"
-              />
-              <h2 className="text-primary mb-2 text-xs font-semibold tracking-widest uppercase">
-                Customer Stories
-              </h2>
-              <h1 className="text-gray-dark mb-4 text-2xl leading-none font-semibold tracking-tighter lg:text-3xl">
-                Real Stories from Our Happy Customers
-              </h1>
-              <p className="text-gray-txt flex-grow text-base leading-relaxed font-medium">
-                Read about the experiences of our customers. Discover how our
-                shirts have made a difference in their lives and their personal
-                style.
-              </p>
-              <div className="mt-8">
-                <a
-                  href="#"
-                  className="bg-primary hover:border-primary hover:text-primary w-full rounded-full border border-transparent px-4 py-2 font-semibold text-white hover:bg-transparent"
-                >
-                  Read more
-                </a>
-              </div>
-            </div>
+            <BlogEntry
+              title="Latest Shirt Trends for 2024"
+              subtitle="Fashion Trends"
+              description="Explore the hottest shirt trends of 2024. From bold prints to classNameic styles, stay ahead of the fashion curve with our expert insights."
+              imageSrc="/assets/images/fashion-trends.jpg"
+              imageAlt="blog"
+            />
+            <BlogEntry
+              title="How to Style Your Shirt for Any Occasion"
+              subtitle="Styling Tips"
+              description="Learn how to style your shirt for different occasions, whether it's a casual day out or a formal event. Get tips from fashion experts."
+              imageSrc="/assets/images/stylisng-tips.jpg"
+              imageAlt="blog"
+            />
+            <BlogEntry
+              title="Real Stories from Our Happy Customers"
+              subtitle="Customer Stories"
+              description="Read about the experiences of our customers. Discover how our shirts have made a difference in their lives and their personal style."
+              imageSrc="/assets/images/customer-stories.jpg"
+              imageAlt="blog"
+            />
           </div>
         </div>
       </section>
@@ -766,148 +711,68 @@ export default function Home() {
       <footer className="border-gray-line border-t">
         <div className="container mx-auto px-4 py-10">
           <div className="-mx-4 flex flex-wrap">
-            <div className="mb-8 w-full px-4 sm:w-1/6">
-              <h3 className="mb-4 text-lg font-semibold">Shop</h3>
-              <ul>
-                <li>
-                  <a href="/shop.html" className="hover:text-primary">
-                    Shop
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="/single-product-page.html"
-                    className="hover:text-primary"
-                  >
-                    Women
-                  </a>
-                </li>
-                <li>
-                  <a href="/shop.html" className="hover:text-primary">
-                    Men
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="/single-product-page.html"
-                    className="hover:text-primary"
-                  >
-                    Shoes
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="/single-product-page.html"
-                    className="hover:text-primary"
-                  >
-                    Accessories
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div className="mb-8 w-full px-4 sm:w-1/6">
-              <h3 className="mb-4 text-lg font-semibold">Pages</h3>
-              <ul>
-                <li>
-                  <a href="/shop.html" className="hover:text-primary">
-                    Shop
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="/single-product-page.html"
-                    className="hover:text-primary"
-                  >
-                    Product
-                  </a>
-                </li>
-                <li>
-                  <a href="/checkout.html" className="hover:text-primary">
-                    Checkout
-                  </a>
-                </li>
-                <li>
-                  <a href="/404.html" className="hover:text-primary">
-                    404
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div className="mb-8 w-full px-4 sm:w-1/6">
-              <h3 className="mb-4 text-lg font-semibold">Account</h3>
-              <ul>
-                <li>
-                  <a href="/cart.html" className="hover:text-primary">
-                    Cart
-                  </a>
-                </li>
-                <li>
-                  <a href="/register.html" className="hover:text-primary">
-                    Registration
-                  </a>
-                </li>
-                <li>
-                  <a href="/register.html" className="hover:text-primary">
-                    Login
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div className="mb-8 w-full px-4 sm:w-1/6">
-              <h3 className="mb-4 text-lg font-semibold">Follow Us</h3>
-              <ul>
-                <li className="mb-2 flex items-center">
-                  <img
-                    src="/assets/images/social_icons/facebook.svg"
-                    alt="Facebook"
-                    className="mr-2 h-4 w-4 transform transition-transform hover:scale-110"
-                  />
-                  <a href="#" className="hover:text-primary">
-                    Facebook
-                  </a>
-                </li>
-                <li className="mb-2 flex items-center">
-                  <img
-                    src="/assets/images/social_icons/twitter.svg"
-                    alt="Twitter"
-                    className="mr-2 h-4 w-4 transform transition-transform hover:scale-110"
-                  />
-                  <a href="#" className="hover:text-primary">
-                    Twitter
-                  </a>
-                </li>
-                <li className="mb-2 flex items-center">
-                  <img
-                    src="/assets/images/social_icons/instagram.svg"
-                    alt="Instagram"
-                    className="mr-2 h-4 w-4 transform transition-transform hover:scale-110"
-                  />
-                  <a href="#" className="hover:text-primary">
-                    Instagram
-                  </a>
-                </li>
-                <li className="mb-2 flex items-center">
-                  <img
-                    src="/assets/images/social_icons/pinterest.svg"
-                    alt="Instagram"
-                    className="mr-2 h-4 w-4 transform transition-transform hover:scale-110"
-                  />
-                  <a href="#" className="hover:text-primary">
-                    Pinterest
-                  </a>
-                </li>
-                <li className="mb-2 flex items-center">
-                  <img
-                    src="/assets/images/social_icons/youtube.svg"
-                    alt="Instagram"
-                    className="mr-2 h-4 w-4 transform transition-transform hover:scale-110"
-                  />
-                  <a href="#" className="hover:text-primary">
-                    YouTube
-                  </a>
-                </li>
-              </ul>
-            </div>
+            <ImprintColumn
+              heading="Shop"
+              links={[
+                { label: 'Shop', href: '/shop.html' },
+                { label: 'Woman', href: '/single-product-page.html' },
+                { label: 'Men', href: '/checkout.html' },
+                { label: 'Shoes', href: '/checkout.html' },
+                { label: 'Accessories', href: '/404.html' },
+              ]}
+            />
+            <ImprintColumn
+              heading="Pages"
+              links={[
+                { label: 'Shop', href: '/shop.html' },
+                { label: 'Product', href: '/single-product-page.html' },
+                { label: 'Checkout', href: '/checkout.html' },
+                { label: '404', href: '/404.html' },
+              ]}
+            />
+            <ImprintColumn
+              heading="Account"
+              links={[
+                { label: 'Cart', href: '/cart.html' },
+                { label: 'Registration', href: '/register.html' },
+                { label: 'Login', href: '/register.html' },
+              ]}
+            />
+            <ImprintColumn
+              heading="Follow us"
+              links={[
+                {
+                  label: 'Facebook',
+                  href: '#',
+                  iconSrc: '/assets/images/social_icons/facebook.svg',
+                  iconAlt: 'Facebook',
+                },
+                {
+                  label: 'Twitter',
+                  href: '#',
+                  iconSrc: '/assets/images/social_icons/twitter.svg',
+                  iconAlt: 'Twitter',
+                },
+                {
+                  label: 'Instagram',
+                  href: '#',
+                  iconSrc: '/assets/images/social_icons/instagram.svg',
+                  iconAlt: 'Instagram',
+                },
+                {
+                  label: 'Pinterest',
+                  href: '#',
+                  iconSrc: '/assets/images/social_icons/pinterest.svg',
+                  iconAlt: 'Pinterest',
+                },
+                {
+                  label: 'YouTube',
+                  href: '#',
+                  iconSrc: '/assets/images/social_icons/youtube.svg',
+                  iconAlt: 'YouTube',
+                },
+              ]}
+            />
             <div className="mb-8 w-full px-4 sm:w-2/6">
               <h3 className="mb-4 text-lg font-semibold">Contact Us</h3>
               <p>
