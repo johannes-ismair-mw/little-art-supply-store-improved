@@ -9,8 +9,7 @@ type CarouselImageProps = {
   label: string;
   imageSrc: string;
   imageAlt: string;
-  title: string;
-  subtitle?: string;
+  title: React.ReactNode;
   active?: boolean;
 };
 
@@ -19,7 +18,6 @@ const CarouselImage = ({
   imageSrc,
   imageAlt,
   title,
-  subtitle,
   active = false,
 }: CarouselImageProps) => {
   return (
@@ -30,22 +28,10 @@ const CarouselImage = ({
       aria-label={label}
     >
       <div className="carousel-image">
-        <a href="#">
-          <img src={imageSrc} alt={imageAlt} />
-        </a>
+        <img src={imageSrc} alt={imageAlt} />
       </div>
 
-      <div className="carousel-caption">
-        <h3>
-          <a href="#">{title}</a>
-        </h3>
-
-        <div>
-          <p>
-            <span className="contrast">{subtitle}</span>
-          </p>
-        </div>
-      </div>
+      <div className="carousel-caption">{title}</div>
     </div>
   );
 };
@@ -60,7 +46,7 @@ export const CarouselSection = () => {
       <section
         className="carousel"
         aria-roledescription="carousel"
-        aria-label="Highlighted television shows"
+        aria-label="Highlights"
       >
         <div className="carousel-inner">
           <div className="controls">
@@ -173,45 +159,35 @@ export const CarouselSection = () => {
 
           <div id="myCarousel-items" className="carousel-items" aria-live="off">
             <CarouselImage
-              label="1 of 6"
-              imageSrc="assets/images/main-slider/5.jpg"
+              label="1 of 3"
+              imageSrc="images/slide1.avif"
               imageAlt="Walking Tour in Amsterdam"
-              title="Dynamic Europe: Amsterdam, Prague, Berlin"
-              subtitle="7 pm Tuesday, March 3, on TV"
+              title={
+                <>
+                  Best <span className="text-primary">Prices</span>
+                </>
+              }
               active
             />
             <CarouselImage
-              label="2 of 6"
-              imageSrc="assets/images/main-slider/4.jpg"
+              label="2 of 3"
+              imageSrc="images/slide2.avif"
               imageAlt="Land's End in Cornwall"
-              title="Travel to Southwest England and Paris"
-              subtitle="Sept. 14 to Sept. 24 or 27 hola"
+              title={
+                <>
+                  Best <span className="text-primary">Products</span>
+                </>
+              }
             />
             <CarouselImage
-              label="3 of 6"
-              imageSrc="assets/images/main-slider/2.png"
+              label="3 of 3"
+              imageSrc="images/slide3.avif"
               imageAlt="Mom and daughter play Daniel Tiger game on notebook computer."
-              title="Great Children's Programming on Public TV"
-            />
-            <CarouselImage
-              label="4 of 6"
-              imageSrc="assets/images/main-slider/4.jpg"
-              imageAlt="A man in a suit and fedora and a woman with coiffed hair look sternly into the camera."
-              title="Foyle’s War Revisited"
-              subtitle="8 pm Sunday, March 8, on TV: Sneak peek at the final season."
-            />
-            <CarouselImage
-              label="5 of 6"
-              imageSrc="assets/images/main-slider/5.jpg"
-              imageAlt="British flag with WILL-TV host David Thiel."
-              title="Great Britain Vote"
-            />
-            <CarouselImage
-              label="6 of 6"
-              imageSrc="assets/images/main-slider/2.png"
-              imageAlt="Mid-American Gardener panelists on the set"
-              title="Mid-American Gardener: Thursdays at 7 pm"
-              subtitle="Watch the latest episodes."
+              title={
+                <>
+                  We Love <span className="text-primary">Our Customers</span>
+                </>
+              }
             />
           </div>
         </div>
