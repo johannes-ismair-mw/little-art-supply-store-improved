@@ -32,7 +32,7 @@ const Product = ({
           <span className="ml-2 text-sm line-through">${originalPrice}</span>
         </div>
         <button
-          className="bg-primary hover:border-primary hover:text-primary w-full rounded-full border border-transparent px-4 py-2 font-semibold text-white hover:bg-transparent"
+          className="bg-primary hover:border-primary hover:text-primary w-full cursor-pointer rounded-full border border-transparent px-4 py-2 font-semibold text-white hover:bg-transparent"
           aria-label={`Add ${name} to cart`}
         >
           Add to Cart
