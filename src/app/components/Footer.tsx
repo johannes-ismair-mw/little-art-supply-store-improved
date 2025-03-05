@@ -1,5 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
-
 type FooterColumnLink = {
   label: string;
   href: string;

@@ -1,6 +1,12 @@
 @import 'tailwindcss';
 @config "../../tailwind.config.ts";
 
+*:focus-visible {
+  @apply outline-primary;
+  @apply outline-2;
+  @apply outline-offset-4;
+}
+
 h1,
 h2,
 h3,
@@ -10,10 +16,6 @@ h6,
 p,
 a {
   font-family: 'Manrope', sans-serif;
-}
-
-.mobile-menu {
-  padding: 2rem;
 }
 
 .dropdown-enter-active,
@@ -27,35 +29,6 @@ a {
   opacity: 0;
   transform: scale(0.9);
 }
-
-.mobile-menu ul {
-  width: 100%;
-  text-align: center;
-}
-
-.mobile-menu li {
-  border-bottom: 1px solid #e0e0e0;
-  padding-bottom: 1rem;
-  padding-top: 1rem;
-}
-
-.mobile-dropdown-menu li {
-  border-bottom: none;
-  border-top: 1px solid #e0e0e0;
-}
-
-.mobile-dropdown-menu li:last-child {
-  padding-bottom: 0;
-}
-
-.mobile-dropdown-menu {
-  margin-top: 12px;
-}
-
-/* .group:hover h3,
-.group:hover p {
-    color: #ffffff;
-} */
 
 @keyframes scaleUp {
   0% {
