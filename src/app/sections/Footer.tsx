@@ -72,31 +72,31 @@ export const Footer = () => {
               {
                 label: 'Facebook',
                 href: '#facebook',
-                iconSrc: '/assets/images/social_icons/facebook.svg',
+                iconSrc: '/images/social_icons/facebook.svg',
                 iconAlt: 'Facebook',
               },
               {
                 label: 'Twitter',
                 href: '#twitter',
-                iconSrc: '/assets/images/social_icons/twitter.svg',
+                iconSrc: '/images/social_icons/twitter.svg',
                 iconAlt: 'Twitter',
               },
               {
                 label: 'Instagram',
                 href: '#instagram',
-                iconSrc: '/assets/images/social_icons/instagram.svg',
+                iconSrc: '/images/social_icons/instagram.svg',
                 iconAlt: 'Instagram',
               },
               {
                 label: 'Pinterest',
                 href: '#pinterest',
-                iconSrc: '/assets/images/social_icons/pinterest.svg',
+                iconSrc: '/images/social_icons/pinterest.svg',
                 iconAlt: 'Pinterest',
               },
               {
                 label: 'YouTube',
                 href: '#youtube',
-                iconSrc: '/assets/images/social_icons/youtube.svg',
+                iconSrc: '/images/social_icons/youtube.svg',
                 iconAlt: 'YouTube',
               },
             ]}
@@ -105,7 +105,7 @@ export const Footer = () => {
             <h3 className="mb-4 text-lg font-semibold">Contact Us</h3>
             <p>
               <img
-                src="assets/images/template-logo.png"
+                src="images/template-logo.png"
                 alt="Logo"
                 className="mb-4 h-[60px]"
               />
@@ -149,17 +149,17 @@ export const Footer = () => {
           </div>
           <div className="w-full text-center lg:w-1/4 lg:text-right">
             <img
-              src="/assets/images/social_icons/paypal.svg"
+              src="/images/social_icons/paypal.svg"
               alt="PayPal"
               className="mr-2 inline-block h-8"
             />
             <img
-              src="/assets/images/social_icons/stripe.svg"
+              src="/images/social_icons/stripe.svg"
               alt="Stripe"
               className="mr-2 inline-block h-8"
             />
             <img
-              src="/assets/images/social_icons/visa.svg"
+              src="/images/social_icons/visa.svg"
               alt="Visa"
               className="inline-block h-8"
             />

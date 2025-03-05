@@ -12,7 +12,7 @@ export const Header = () => {
         <div className="container flex items-center justify-between py-4">
           <a href="index.html">
             <img
-              src="assets/images/template-white-logo.png"
+              src="images/template-white-logo.png"
               alt="Logo"
               className="mr-4 h-14"
             />
@@ -77,11 +77,7 @@ export const Header = () => {
               aria-label="Search"
               className="cursor-pointer"
             >
-              <img
-                src="assets/images/search-icon.svg"
-                alt=""
-                className="h-6 w-6"
-              />
+              <img src="images/search-icon.svg" alt="" className="h-6 w-6" />
             </button>
           </search>
         </div>
