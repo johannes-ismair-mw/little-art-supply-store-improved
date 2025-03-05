@@ -1,6 +1,8 @@
 @import 'tailwindcss';
 @config "../../tailwind.config.ts";
 
+@import '../components/carousel/carousel.css';
+
 *:focus-visible {
   @apply outline-primary;
   @apply outline-2;

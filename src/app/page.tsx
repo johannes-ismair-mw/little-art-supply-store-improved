@@ -1,9 +1,10 @@
-import { ArtSection } from './components/ArtSection';
-import { FeedbackSection } from './components/FeedbackSection';
-import { Footer } from './components/Footer';
-import { Header } from './components/Header';
-import { ProductSection } from './components/ProductSection';
-import { WelcomeSection } from './components/WelcomeSection';
+import { ArtSection } from './sections/ArtSection';
+import { CarouselSection } from './sections/CarouselSection';
+import { FeedbackSection } from './sections/FeedbackSection';
+import { Footer } from './sections/Footer';
+import { Header } from './sections/Header';
+import { ProductSection } from './sections/ProductSection';
+import { WelcomeSection } from './sections/WelcomeSection';
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       </a>
       <Header />
       <main id="main-content">
+        <CarouselSection />
         <WelcomeSection />
         <ProductSection />
         <ArtSection />
