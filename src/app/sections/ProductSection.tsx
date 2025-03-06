@@ -14,23 +14,23 @@ const ProductCard = ({
   colors,
 }: Product) => {
   return (
-    <div className="mb-8 w-full px-4 sm:w-1/2 lg:w-1/4">
-      <div className="rounded-lg bg-white p-3 shadow-lg">
-        <img
-          src={imageSrc}
-          alt={imageAlt}
-          className="mb-4 h-64 w-full rounded-lg object-contain object-center"
-        />
-        <a href="#" className="mb-2 text-lg font-semibold">
-          {name}
-        </a>
-        <p className="my-2">{tags}</p>
-        <div className="mb-4 flex items-center">
-          <span className="text-primary text-lg font-bold">${price}</span>
-          <span className="ml-2 text-sm line-through">${originalPrice}</span>
-        </div>
+    <div className="flex w-full flex-col rounded-lg bg-white p-3 shadow-lg">
+      <img
+        src={imageSrc}
+        alt={imageAlt}
+        className="mb-4 h-64 w-full rounded-lg object-contain object-center"
+      />
+      <a href="#" className="mb-2 text-lg font-semibold">
+        {name}
+      </a>
+      <p className="my-2">{tags}</p>
+      <div className="mb-4 flex items-center">
+        <span className="text-primary text-lg font-bold">${price}</span>
+        <span className="ml-2 text-sm line-through">${originalPrice}</span>
+      </div>
+      {colors && (
         <div className="colors">
-          {(colors ?? []).map((color, index) => (
+          {colors.map((color, index) => (
             <label
               key={color}
               htmlFor={`${name}-${color}`}
@@ -47,13 +47,14 @@ const ProductCard = ({
             </label>
           ))}
         </div>
-        <button
-          className="bg-primary hover:border-primary hover:text-primary w-full cursor-pointer rounded-full border border-transparent px-4 py-2 font-semibold text-white hover:bg-transparent"
-          aria-label={`Add ${name} to cart`}
-        >
-          Add to Cart
-        </button>
-      </div>
+      )}
+      <div className="flex-grow"></div>
+      <button
+        className="bg-primary hover:border-primary hover:text-primary w-full cursor-pointer self-end rounded-full border border-transparent px-4 py-2 font-semibold text-white hover:bg-transparent"
+        aria-label={`Add ${name} to cart`}
+      >
+        Add to Cart
+      </button>
     </div>
   );
 };
@@ -111,7 +112,7 @@ export const ProductSection = () => {
           Products
         </h2>
 
-        <div className="mb-4 flex items-center gap-4">
+        <div className="mb-4 flex flex-wrap items-center gap-4">
           {filters.map((filter) => (
             <ToggleButton
               key={filter}
@@ -123,7 +124,7 @@ export const ProductSection = () => {
           ))}
         </div>
 
-        <div className="-mx-4 flex flex-wrap">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {filteredProducts.map((product) => (
             <ProductCard key={product.name} {...product} />
           ))}
