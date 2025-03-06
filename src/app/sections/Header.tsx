@@ -25,7 +25,7 @@ export const Header = () => {
               aria-label="Open mobile menu"
             >
               <svg
-                className="h-6 w-6"
+                className={clsx('h-6 w-6', { hidden: openMobileMenu })}
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -35,6 +35,17 @@ export const Header = () => {
                   strokeLinejoin="round"
                   strokeWidth="2"
                   d="M4 6h16M4 12h16m-7 6h7"
+                />
+              </svg>
+              <svg
+                className={clsx('h-6 w-6', { hidden: !openMobileMenu })}
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M6.225 4.811a.875.875 0 00-1.238 1.238l5.564 5.564-5.564 5.564a.875.875 0 001.238 1.238L12 12.851l5.564 5.564a.875.875 0 001.238-1.238l-5.564-5.564 5.564-5.564a.875.875 0 00-1.238-1.238L12 10.613 6.225 4.811z"
+                  clip-rule="evenodd"
                 />
               </svg>
             </button>
