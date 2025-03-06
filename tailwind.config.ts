@@ -29,6 +29,16 @@ export default {
         txt: '#4c4d56',
         line: '#E5E5E5',
       },
+      green: {
+        light: '#A8E6CF',
+        default: '#4CAF50',
+        dark: '#2E7D32',
+      },
+      red: {
+        light: '#FF8A80',
+        default: '#F44336',
+        dark: '#C62828',
+      },
     },
     extend: {},
   },
