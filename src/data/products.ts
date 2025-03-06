@@ -1,4 +1,15 @@
-export const products = [
+export type Product = {
+  name: string;
+  tags: string;
+  imageSrc: string;
+  imageAlt: string;
+  price: number;
+  originalPrice: number;
+  category: string;
+  colors?: string[];
+};
+
+export const products: Product[] = [
   {
     name: 'Oil Paint Standard',
     tags: 'Williamsburg',
@@ -7,6 +18,7 @@ export const products = [
     price: 19.99,
     originalPrice: 24.99,
     category: 'Oil Paints',
+    colors: ['red', 'green', 'blue', 'yellow'],
   },
   {
     name: 'Oil Paint Deluxe',
@@ -16,6 +28,7 @@ export const products = [
     price: 29.99,
     originalPrice: 39.99,
     category: 'Oil Paints',
+    colors: ['pink', 'purple'],
   },
   {
     name: 'Oil Paint Premium',
@@ -25,6 +38,7 @@ export const products = [
     price: 15.99,
     originalPrice: 19.99,
     category: 'Acrylic Paints',
+    colors: ['blue', 'turquoise'],
   },
   {
     name: 'Oil Paint Mono Special',

@@ -1,26 +1,18 @@
 'use client';
 
-import { products } from '../../data/products';
+import { Product, products } from '../../data/products';
 import clsx from 'clsx';
 import { useState } from 'react';
 
-type ProductProps = {
-  name: string;
-  tags: string;
-  imageSrc: string;
-  imageAlt: string;
-  price: number;
-  originalPrice: number;
-};
-
-const Product = ({
+const ProductCard = ({
   name,
   tags,
   imageSrc,
   imageAlt,
   price,
   originalPrice,
-}: ProductProps) => {
+  colors,
+}: Product) => {
   return (
     <div className="mb-8 w-full px-4 sm:w-1/2 lg:w-1/4">
       <div className="rounded-lg bg-white p-3 shadow-lg">
@@ -36,6 +28,24 @@ const Product = ({
         <div className="mb-4 flex items-center">
           <span className="text-primary text-lg font-bold">${price}</span>
           <span className="ml-2 text-sm line-through">${originalPrice}</span>
+        </div>
+        <div className="colors">
+          {(colors ?? []).map((color, index) => (
+            <label
+              key={color}
+              htmlFor={`${name}-${color}`}
+              className={clsx('radio-container', color)}
+            >
+              <input
+                id={`${name}-${color}`}
+                type="radio"
+                value={index}
+                name={`${name}-color`}
+              />
+              <span className="checkmark" aria-hidden="true" />
+              <span className="color-label">{color}</span>
+            </label>
+          ))}
         </div>
         <button
           className="bg-primary hover:border-primary hover:text-primary w-full cursor-pointer rounded-full border border-transparent px-4 py-2 font-semibold text-white hover:bg-transparent"
@@ -115,7 +125,7 @@ export const ProductSection = () => {
 
         <div className="-mx-4 flex flex-wrap">
           {filteredProducts.map((product) => (
-            <Product key={product.name} {...product} />
+            <ProductCard key={product.name} {...product} />
           ))}
         </div>
       </div>

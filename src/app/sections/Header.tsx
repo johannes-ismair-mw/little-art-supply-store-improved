@@ -43,9 +43,9 @@ export const Header = () => {
                 fill="currentColor"
               >
                 <path
-                  fill-rule="evenodd"
+                  fillRule="evenodd"
                   d="M6.225 4.811a.875.875 0 00-1.238 1.238l5.564 5.564-5.564 5.564a.875.875 0 001.238 1.238L12 12.851l5.564 5.564a.875.875 0 001.238-1.238l-5.564-5.564 5.564-5.564a.875.875 0 00-1.238-1.238L12 10.613 6.225 4.811z"
-                  clip-rule="evenodd"
+                  clipRule="evenodd"
                 />
               </svg>
             </button>
