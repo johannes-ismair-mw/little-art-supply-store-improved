@@ -12,9 +12,9 @@ export const Header = () => {
         <div className="container flex items-center justify-between py-4">
           <a href="index.html">
             <img
-              src="images/template-white-logo.png"
-              alt="Logo"
-              className="mr-4 h-14"
+              src="images/logo.webp"
+              alt="Little Art Supply Store Logo"
+              className="mr-4 h-14 invert"
             />
           </a>
 

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Art Supply Store',
+  title: 'Little Art Supply Store',
   description:
     'A cozy haven for creatives, offering a wide range of high-quality art supplies to inspire your next masterpiece.',
 };

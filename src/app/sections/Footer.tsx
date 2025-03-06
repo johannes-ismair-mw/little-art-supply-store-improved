@@ -89,8 +89,8 @@ export const Footer = () => {
             <h3 className="mb-4 text-lg font-semibold">Contact Us</h3>
             <p>
               <img
-                src="images/template-logo.png"
-                alt="Logo"
+                src="images/logo.webp"
+                alt="Little Art Supply Store Logo"
                 className="mb-4 h-[60px]"
               />
             </p>
@@ -107,7 +107,7 @@ export const Footer = () => {
         <div className="container mx-auto flex flex-wrap items-center justify-between px-4">
           <div className="mb-4 w-full text-center lg:mb-0 lg:w-3/4 lg:text-left">
             <p className="mb-2 font-bold">
-              &copy; 2025 Art Supply Store. All rights reserved.
+              &copy; 2025 Little Art Supply Store. All rights reserved.
             </p>
             <ul className="mb-4 flex justify-center space-x-4 lg:mb-0 lg:justify-start">
               <li>
