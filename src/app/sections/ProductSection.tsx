@@ -1,6 +1,6 @@
 'use client';
 
-import { Product, products } from '../../data/products';
+import { Color, Product, products } from '../../data/products';
 import clsx from 'clsx';
 import { useState } from 'react';
 
@@ -29,42 +29,7 @@ const ProductCard = ({
       {colors && (
         <div className="mb-6 flex justify-center gap-4">
           {colors.map((color) => (
-            <label
-              key={color}
-              htmlFor={`${name}-${color}`}
-              className={clsx(
-                'radio-container',
-                'relative block h-6 w-6 rounded border-2',
-                {
-                  'bg-vibrant-red': color === 'red',
-                  'bg-vibrant-green': color === 'green',
-                  'bg-vibrant-blue': color === 'blue',
-                  'bg-vibrant-yellow': color === 'yellow',
-                  'bg-vibrant-pink': color === 'pink',
-                  'bg-vibrant-purple': color === 'purple',
-                  'bg-vibrant-turquoise': color === 'turquoise',
-                }
-              )}
-            >
-              <input
-                id={`${name}-${color}`}
-                type="radio"
-                value={color}
-                name={`${name}-color`}
-                className="peer absolute top-[-2px] left-[-2px] m-0 h-6 w-6 cursor-pointer opacity-0"
-              />
-              <span
-                className={clsx(
-                  'after:absolute after:left-[6px] after:hidden after:h-4 after:w-2 after:rotate-[35deg] after:border-r-2 after:border-b-2 peer-checked:after:block',
-                  ['yellow', 'pink', 'turquoise'].includes(color)
-                    ? 'after:border-black'
-                    : 'after:border-white'
-                )}
-              />
-              <span className="color-label bg-gray-line before:border-b-gray-line absolute top-6 left-1/2 inline-block translate-x-[-50%] rounded px-2 py-1 opacity-0 peer-focus:opacity-100 before:absolute before:top-[-5px] before:left-[50%] before:block before:translate-x-[-50%] before:border-6 before:border-t-0 before:border-transparent">
-                {color}
-              </span>
-            </label>
+            <ColorBox key={color} color={color} />
           ))}
         </div>
       )}
@@ -76,6 +41,47 @@ const ProductCard = ({
         Add to Cart
       </button>
     </div>
+  );
+};
+
+const ColorBox = ({ color }: { color: Color }) => {
+  return (
+    <label
+      key={color}
+      htmlFor={`${name}-${color}`}
+      className={clsx(
+        'radio-container',
+        'relative block h-6 w-6 rounded border-2',
+        {
+          'bg-vibrant-red': color === 'red',
+          'bg-vibrant-green': color === 'green',
+          'bg-vibrant-blue': color === 'blue',
+          'bg-vibrant-yellow': color === 'yellow',
+          'bg-vibrant-pink': color === 'pink',
+          'bg-vibrant-purple': color === 'purple',
+          'bg-vibrant-turquoise': color === 'turquoise',
+        }
+      )}
+    >
+      <input
+        id={`${name}-${color}`}
+        type="radio"
+        value={color}
+        name={`${name}-color`}
+        className="peer absolute top-[-2px] left-[-2px] m-0 h-6 w-6 cursor-pointer opacity-0"
+      />
+      <span
+        className={clsx(
+          'after:absolute after:left-[6px] after:hidden after:h-4 after:w-2 after:rotate-[35deg] after:border-r-2 after:border-b-2 peer-checked:after:block',
+          ['yellow', 'pink', 'turquoise'].includes(color)
+            ? 'after:border-black'
+            : 'after:border-white'
+        )}
+      />
+      <span className="color-label bg-gray-line before:border-b-gray-line absolute top-6 left-1/2 inline-block translate-x-[-50%] rounded px-2 py-1 opacity-0 peer-focus:opacity-100 before:absolute before:top-[-5px] before:left-[50%] before:block before:translate-x-[-50%] before:border-6 before:border-t-0 before:border-transparent">
+        {color}
+      </span>
+    </label>
   );
 };
 

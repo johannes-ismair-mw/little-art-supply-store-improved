@@ -1,3 +1,12 @@
+export type Color =
+  | 'red'
+  | 'green'
+  | 'blue'
+  | 'yellow'
+  | 'pink'
+  | 'purple'
+  | 'turquoise';
+
 export type Product = {
   name: string;
   tags: string;
@@ -6,7 +15,7 @@ export type Product = {
   price: number;
   originalPrice: number;
   category: string;
-  colors?: string[];
+  colors?: Color[];
 };
 
 export const products: Product[] = [
