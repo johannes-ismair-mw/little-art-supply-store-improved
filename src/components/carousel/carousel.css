@@ -127,7 +127,7 @@ img.reload {
 .carousel .controls button:focus svg .background,
 .carousel .controls button:hover svg .background,
 .carousel .controls button:hover svg .border {
-  fill: #ff0042;
+  fill: #4169e1;
   stroke: #005a9c;
   opacity: 1;
 }

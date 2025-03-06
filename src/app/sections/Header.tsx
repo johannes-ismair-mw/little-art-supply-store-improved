@@ -22,6 +22,7 @@ export const Header = () => {
             <button
               className="cursor-pointer text-white"
               onClick={() => setOpenMobileMenu(!openMobileMenu)}
+              aria-label="Open mobile menu"
             >
               <svg
                 className="h-6 w-6"

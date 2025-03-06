@@ -9,7 +9,7 @@ type CarouselImageProps = {
   label: string;
   imageSrc: string;
   imageAlt: string;
-  title: React.ReactNode;
+  title: string;
   active?: boolean;
 };
 
@@ -161,33 +161,21 @@ export const CarouselSection = () => {
             <CarouselImage
               label="1 of 3"
               imageSrc="images/slide1.avif"
-              imageAlt="Walking Tour in Amsterdam"
-              title={
-                <>
-                  Best <span className="text-primary">Prices</span>
-                </>
-              }
+              imageAlt="Brushes and Colors"
+              title="Best Prices"
               active
             />
             <CarouselImage
               label="2 of 3"
               imageSrc="images/slide2.avif"
-              imageAlt="Land's End in Cornwall"
-              title={
-                <>
-                  Best <span className="text-primary">Products</span>
-                </>
-              }
+              imageAlt="Brushes and Colors"
+              title="Best Products"
             />
             <CarouselImage
               label="3 of 3"
               imageSrc="images/slide3.avif"
-              imageAlt="Mom and daughter play Daniel Tiger game on notebook computer."
-              title={
-                <>
-                  We Love <span className="text-primary">Our Customers</span>
-                </>
-              }
+              imageAlt="Brushes and Colors"
+              title="We Love Our Customers"
             />
           </div>
         </div>

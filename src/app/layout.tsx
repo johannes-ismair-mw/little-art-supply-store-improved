@@ -3,6 +3,8 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Art Supply Store',
+  description:
+    'A cozy haven for creatives, offering a wide range of high-quality art supplies to inspire your next masterpiece.',
 };
 
 export default function RootLayout({

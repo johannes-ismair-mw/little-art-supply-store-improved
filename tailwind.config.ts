@@ -21,7 +21,7 @@ export default {
       current: 'currentColor',
       white: '#ffffff',
       black: '#010717',
-      primary: '#ff0042',
+      primary: '#4169E1',
       gray: {
         lighter: '#FAF7F3',
         light: '#323232',
