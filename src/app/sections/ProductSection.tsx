@@ -1,3 +1,9 @@
+'use client';
+
+import { products } from '../../data/products';
+import clsx from 'clsx';
+import { useState } from 'react';
+
 type ProductProps = {
   name: string;
   tags: string;
@@ -42,76 +48,75 @@ const Product = ({
   );
 };
 
+type ToggleButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
+  isPressed?: boolean;
+};
+
+const ToggleButton = ({ children, isPressed, onClick }: ToggleButtonProps) => {
+  return (
+    <button
+      onClick={onClick}
+      aria-pressed={isPressed}
+      className={clsx(
+        'cursor-pointer rounded-full border px-4 py-2 font-semibold',
+        {
+          'border-primary text-primary bg-transparent': !isPressed,
+          'bg-primary border-transparent text-white': isPressed,
+        }
+      )}
+    >
+      {children} {isPressed && '✕'}
+    </button>
+  );
+};
+
 export const ProductSection = () => {
+  const [activeFilters, setActiveFilters] = useState<string[]>([]);
+
+  const toggleFilter = (filter: string) => {
+    setActiveFilters((prev) =>
+      prev.includes(filter)
+        ? prev.filter((item) => item !== filter)
+        : [...prev, filter]
+    );
+  };
+
+  const filters = [
+    'Acrylic Paints',
+    'Oil Paints',
+    'Water Colors',
+    'Spray Cans',
+  ];
+
+  const filteredProducts = products.filter(
+    (product) =>
+      activeFilters.length === 0 || activeFilters.includes(product.category)
+  );
+
   return (
     <section id="popular-products">
       <div className="container mx-auto px-4">
-        <h2 className="mb-8 text-2xl font-bold">Popular products</h2>
+        <h2 className="mb-4 text-2xl font-bold" role="status">
+          {activeFilters.length === 0 ? 'Popular' : filteredProducts.length}{' '}
+          Products
+        </h2>
+
+        <div className="mb-4 flex items-center gap-4">
+          {filters.map((filter) => (
+            <ToggleButton
+              key={filter}
+              onClick={() => toggleFilter(filter)}
+              isPressed={activeFilters.includes(filter)}
+            >
+              {filter}
+            </ToggleButton>
+          ))}
+        </div>
+
         <div className="-mx-4 flex flex-wrap">
-          <Product
-            name="Oil Paint Standard"
-            tags="Williamsburg"
-            imageSrc="images/product1.webp"
-            imageAlt="Product 1"
-            price={19.99}
-            originalPrice={24.99}
-          />
-          <Product
-            name="Oil Paint Deluxe"
-            tags="Winsor & Newton"
-            imageSrc="images/product2.webp"
-            imageAlt="Winsor & Newton"
-            price={29.99}
-            originalPrice={39.99}
-          />
-          <Product
-            name="Oil Paint Premium"
-            tags="Mont Marte"
-            imageSrc="images/product3.jpg"
-            imageAlt="Product 3"
-            price={15.99}
-            originalPrice={19.99}
-          />
-          <Product
-            name="Oil Paint Mono Special"
-            tags="Williamsburg"
-            imageSrc="images/product4.jpg"
-            imageAlt="Product 4"
-            price={39.99}
-            originalPrice={49.99}
-          />
-          <Product
-            name="Oil Paint Set of 3"
-            tags="Gamblin"
-            imageSrc="images/product5.jpg"
-            imageAlt="Product 1"
-            price={19.99}
-            originalPrice={24.99}
-          />
-          <Product
-            name="Oil Paint Set of 5"
-            tags="Cobra"
-            imageSrc="images/product6.jpg"
-            imageAlt="Product 2"
-            price={29.99}
-            originalPrice={39.99}
-          />
-          <Product
-            name="Oil Paint Set of 10"
-            tags="kingart"
-            imageSrc="images/product7.jpg"
-            imageAlt="Product 3"
-            price={15.99}
-            originalPrice={19.99}
-          />
-          <Product
-            name="Oil Paint Set of 18"
-            tags="Williamsburg"
-            imageSrc="images/product8.jpg"
-            imageAlt="Product 4"
-            price={39.99}
-            originalPrice={49.99}
-          />
+          {filteredProducts.map((product) => (
+            <Product key={product.name} {...product} />
+          ))}
         </div>
       </div>
     </section>
