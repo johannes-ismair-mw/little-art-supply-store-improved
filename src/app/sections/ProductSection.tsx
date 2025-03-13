@@ -29,7 +29,7 @@ const ProductCard = ({
       {colors && (
         <div className="mb-6 flex justify-center gap-4">
           {colors.map((color) => (
-            <ColorBox key={color} color={color} />
+            <ColorBox key={color} name={name} color={color} />
           ))}
         </div>
       )}
@@ -44,7 +44,7 @@ const ProductCard = ({
   );
 };
 
-const ColorBox = ({ color }: { color: Color }) => {
+const ColorBox = ({ name, color }: { name: string; color: Color }) => {
   return (
     <label
       key={color}
