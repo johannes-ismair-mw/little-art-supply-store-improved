@@ -24,6 +24,7 @@ const ProductCard = ({
       <p className="my-2">{tags}</p>
       <div className="mb-4 flex items-center">
         <span className="text-primary text-lg font-bold">${price}</span>
+        <span className="sr-only">reduced from</span>
         <span className="ml-2 text-sm line-through">${originalPrice}</span>
       </div>
       {colors && (
